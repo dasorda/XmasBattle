@@ -140,6 +140,13 @@
     filter:drop-shadow(0 0 26px var(--kg,#ffc92899));animation:slam .6s}
   .ko[data-w=g]{--kg:#4dff3a99}.ko[data-w=s]{--kg:#ff2a2a99}
   .ko h1{font-size:clamp(90px,22vw,240px)!important}
+  .links{display:flex;justify-content:center;margin-top:24px;padding:0 16px}
+  .cal{display:inline-block;transform:skewX(-14deg);padding:8px clamp(28px,6vw,64px);border:3px solid var(--gold-2);border-radius:14px;
+    background:linear-gradient(#f5b514,#a85a05);color:#1b1000;text-decoration:none;font-size:clamp(24px,5vw,40px);line-height:1.1;
+    box-shadow:0 0 22px #ffc92866,0 6px 0 #000;transition:transform .06s,box-shadow .06s}
+  .cal span{display:block;transform:skewX(14deg)}
+  .cal:active{transform:skewX(-14deg) translateY(5px);box-shadow:0 0 22px #ffc92866,0 1px 0 #000}
+  .cal:focus-visible{outline:4px solid #fff;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -182,6 +189,8 @@
   </main>
 
   <div class="tag"><span>GIOCA PER LA TUA FAZIONE!</span></div>
+
+  <div class="links"><a class="cal" href="https://www.mytournament.info/XmasBattle2026" target="_blank" rel="noopener"><span>CALENDARIO GARE</span></a></div>
 </div>
 
 <div class="ko" id="ko">
