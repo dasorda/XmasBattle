@@ -157,6 +157,10 @@
     mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent,#000 7%,#000 93%,transparent);
     mask-composite:intersect}
   .ko[data-w=g]{--kg:#4dff3a55}.ko[data-w=s]{--kg:#ff2a2a55}
+  .ko{justify-content:flex-start;gap:14px;padding:18px 16px 24px}
+  .ko>:first-child{margin-top:auto}.ko>:last-child{margin-bottom:auto}
+  .kofig img{max-height:54vh;max-width:min(94vw,640px)}
+  .ko h2{font-size:clamp(40px,9.5vw,110px);line-height:1;animation:slam .6s}
 </style>
 </head>
 <body>
@@ -203,7 +207,6 @@
 
 <div class="ko" id="ko">
   <div class="kofig"><img id="koImg" alt=""></div>
-  <h1 class="gold">K.O.</h1>
   <h2 class="gold" id="winner"></h2>
   <div class="winsub" id="winnerSub"></div>
   <button class="small" id="close">Chiudi</button>
